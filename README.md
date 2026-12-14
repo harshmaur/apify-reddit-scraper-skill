@@ -31,6 +31,7 @@ Either `apify login` (Apify CLI) or `export APIFY_TOKEN=...` from [Apify Console
 - Cost estimation before running (pay per result, $0.02 per run + $0.002 per item).
 - The traps: permalinks in `subredditUrls` silently return nothing, the ~1,000-post ceiling per listing, fields that can be `null`.
 - Reading the output: `dataType` rows for posts, comments, communities and users.
+- Saving AI-ready files for LLM fine-tuning (JSONL) and RAG (markdown) with `outputFormat`.
 - Setting up recurring monitoring with Apify Schedules and MCP-connector delivery.
 
 ## Contents
